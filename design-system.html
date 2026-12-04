@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Design system | [YOUR NAME]</title>
+  <meta name="description" content="The colours, type, spacing and rules this site follows.">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/design-system.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">[YOUR NAME OR LOGO]</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section section--tight">
+      <div class="container">
+        <h1>Design system</h1>
+        <p class="lede">This page shows your rules. Change the tokens file and it updates.</p>
+        <p class="note">The tokens live in <code>css/tokens.css</code>. The written rules live in <code>DESIGN.md</code> and <code>BRAND.md</code>. Lines in [BRACKETS] are filled in during move 03.</p>
+      </div>
+    </section>
+
+    <section class="section section--alt section--tight" aria-labelledby="ds-colour">
+      <div class="container">
+        <div class="section-intro">
+          <h2 id="ds-colour">Colour</h2>
+          <p>One swatch for each colour token. Hex values are filled in from <code>DESIGN.md</code>.</p>
+        </div>
+        <ul class="ds-swatches">
+          <li class="ds-swatch"><span class="ds-chip" style="background: var(--color-bg)"></span><div><p class="ds-token">--color-bg</p><p class="ds-hex">[HEX] Page background</p></div></li>
+          <li class="ds-swatch"><span class="ds-chip" style="background: var(--color-surface)"></span><div><p class="ds-token">--color-surface</p><p class="ds-hex">[HEX] Cards and alternate sections</p></div></li>
+          <li class="ds-swatch"><span class="ds-chip" style="background: var(--color-text)"></span><div><p class="ds-token">--color-text</p><p class="ds-hex">[HEX] Text</p></div></li>
+          <li class="ds-swatch"><span class="ds-chip" style="background: var(--color-muted)"></span><div><p class="ds-token">--color-muted</p><p class="ds-hex">[HEX] Secondary text</p></div></li>
+          <li class="ds-swatch"><span class="ds-chip" style="background: var(--color-accent)"></span><div><p class="ds-token">--color-accent</p><p class="ds-hex">[HEX] Buttons and links</p></div></li>
+          <li class="ds-swatch"><span class="ds-chip" style="background: var(--color-on-accent)"></span><div><p class="ds-token">--color-on-accent</p><p class="ds-hex">[HEX] Text on the accent colour</p></div></li>
+          <li class="ds-swatch"><span class="ds-chip" style="background: var(--color-border)"></span><div><p class="ds-token">--color-border</p><p class="ds-hex">[HEX] Borders and dividers</p></div></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-labelledby="ds-type">
+      <div class="container">
+        <div class="section-intro">
+          <h2 id="ds-type">Type</h2>
+          <p>Two fonts, then every step of the scale.</p>
+        </div>
+        <div class="grid grid--3">
+          <div class="ds-font ds-font--display">
+            <p class="ds-token">--font-display</p>
+            <p class="ds-sample">Of course.</p>
+            <p class="fine-print">[DISPLAY FONT NAME]</p>
+          </div>
+          <div class="ds-font ds-font--body">
+            <p class="ds-token">--font-body</p>
+            <p class="ds-sample">Of course.</p>
+            <p class="fine-print">[BODY FONT NAME]</p>
+          </div>
+        </div>
+        <h3 class="ds-nav-note">Type scale</h3>
+        <ul class="ds-scale">
+          <li><p class="ds-token">--text-xs</p><p class="ds-line" style="font-size: var(--text-xs)">The quick brown fox jumps over the lazy dog.</p></li>
+          <li><p class="ds-token">--text-sm</p><p class="ds-line" style="font-size: var(--text-sm)">The quick brown fox jumps over the lazy dog.</p></li>
+          <li><p class="ds-token">--text-base</p><p class="ds-line" style="font-size: var(--text-base)">The quick brown fox jumps over the lazy dog.</p></li>
+          <li><p class="ds-token">--text-lg</p><p class="ds-line" style="font-size: var(--text-lg)">The quick brown fox jumps over the lazy dog.</p></li>
+          <li><p class="ds-token">--text-xl</p><p class="ds-line" style="font-size: var(--text-xl)">The quick brown fox jumps over the lazy dog.</p></li>
+          <li><p class="ds-token">--text-2xl</p><p class="ds-line" style="font-size: var(--text-2xl)">The quick brown fox jumps.</p></li>
+          <li><p class="ds-token">--text-3xl</p><p class="ds-line" style="font-size: var(--text-3xl)">The quick brown fox.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--alt section--tight" aria-labelledby="ds-spacing">
+      <div class="container">
+        <div class="section-intro">
+          <h2 id="ds-spacing">Spacing</h2>
+          <p>Each bar is as wide as its token.</p>
+        </div>
+        <ul class="ds-spaces">
+          <li><p class="ds-token">--space-1</p><span class="ds-bar" style="width: var(--space-1)"></span></li>
+          <li><p class="ds-token">--space-2</p><span class="ds-bar" style="width: var(--space-2)"></span></li>
+          <li><p class="ds-token">--space-3</p><span class="ds-bar" style="width: var(--space-3)"></span></li>
+          <li><p class="ds-token">--space-4</p><span class="ds-bar" style="width: var(--space-4)"></span></li>
+          <li><p class="ds-token">--space-5</p><span class="ds-bar" style="width: var(--space-5)"></span></li>
+          <li><p class="ds-token">--space-6</p><span class="ds-bar" style="width: var(--space-6)"></span></li>
+          <li><p class="ds-token">--space-7</p><span class="ds-bar" style="width: var(--space-7)"></span></li>
+          <li><p class="ds-token">--space-8</p><span class="ds-bar" style="width: var(--space-8)"></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-labelledby="ds-shape">
+      <div class="container">
+        <div class="section-intro">
+          <h2 id="ds-shape">Shape</h2>
+          <p>Corner radius and border, as the site uses them.</p>
+        </div>
+        <div class="ds-shapes">
+          <div class="ds-shape ds-shape--radius"><p class="ds-token">--radius</p></div>
+          <div class="ds-shape ds-shape--border"><p class="ds-token">--border-width</p></div>
+          <div class="ds-shape ds-shape--dashed"><p class="ds-token">Dashed image box</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt section--tight" aria-labelledby="ds-components">
+      <div class="container">
+        <div class="section-intro">
+          <h2 id="ds-components">Components</h2>
+          <p>These use the same classes as the real pages.</p>
+        </div>
+        <div class="ds-demo">
+          <div>
+            <h3>Buttons</h3>
+            <div class="actions">
+              <a class="button" href="contact.html">[PRIMARY ACTION]</a>
+              <a class="button button--secondary" href="services.html">[SECONDARY ACTION]</a>
+            </div>
+          </div>
+          <div>
+            <h3>Card</h3>
+            <article class="card">
+              <h3>[CARD TITLE]</h3>
+              <p>[ONE OR TWO SENTENCES. Specifics, not adjectives.]</p>
+              <a class="card__link" href="services.html">[LINK TEXT]</a>
+            </article>
+          </div>
+          <div>
+            <h3>Form field</h3>
+            <form class="form" action="design-system.html" onsubmit="return false">
+              <div class="field">
+                <label for="ds-name">[FIELD LABEL]</label>
+                <input id="ds-name" name="name" type="text" autocomplete="off">
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" aria-labelledby="ds-voice">
+      <div class="container">
+        <div class="section-intro">
+          <h2 id="ds-voice">Voice</h2>
+          <p>This mirrors <code>BRAND.md</code>.</p>
+        </div>
+        <ul class="ds-list">
+          <li><strong>Sounds like:</strong> [3 words]</li>
+          <li><strong>Never sounds like:</strong> [3 words]</li>
+          <li><strong>Words we never use:</strong> [list]</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--alt section--tight" aria-labelledby="ds-imagery">
+      <div class="container">
+        <div class="section-intro">
+          <h2 id="ds-imagery">Imagery and never rules</h2>
+          <p>These mirror <code>DESIGN.md</code>.</p>
+        </div>
+        <div class="ds-two">
+          <div>
+            <h3>Image rules</h3>
+            <ol>
+              <li>[IMAGE RULE 1]</li>
+              <li>[IMAGE RULE 2]</li>
+              <li>[IMAGE RULE 3]</li>
+            </ol>
+          </div>
+          <div>
+            <h3>Never</h3>
+            <ol>
+              <li>Never [DON'T 1]</li>
+              <li>Never [DON'T 2]</li>
+              <li>Never [DON'T 3]</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div>
+        <p><strong>[YOUR NAME]</strong></p>
+        <p class="fine-print">[ONE LINE: what you do]</p>
+        <p class="fine-print">[CITY OR SERVICE AREA]</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="design-system.html" aria-current="page">Design system</a></li>
+        </ul>
+      </nav>
+      <p class="fine-print">[COPYRIGHT LINE: year and name]</p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -25,6 +25,12 @@ Token names: `--color-bg`, `--color-surface`, `--color-text`, `--color-muted`, `
 - Why this pairing: [ONE SENTENCE. The reason, tied to the brand.]
 - The one typographic idea: [FOR EXAMPLE: one script word in a serif headline]
 
+## Voice (short version, full version in BRAND.md)
+
+- Sounds like: [3 WORDS]
+- Never sounds like: [3 WORDS]
+- Words we never use: [LIST]
+
 ## Type scale
 
 | Step | Size | Used for |

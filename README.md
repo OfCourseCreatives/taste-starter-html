@@ -67,10 +67,18 @@ Do them in order.
 - `css/tokens.css`: every design decision (colours, fonts, sizes, spacing)
 - `css/site.css`: layout, built only from the tokens
 - `BRAND.md`, `DESIGN.md`, `references/`: your brief, your rules, your inspiration
-- `prompts/`: one prompt per move
+- `design-system.html`: a page that shows your colours, type, spacing and rules from the tokens
+- `skills/my-brand/SKILL.md`: a Claude skill that loads your design system first
+- `prompts/`: one prompt per move, plus `08-use-your-system-everywhere.md`
 - `CLAUDE.md`: instructions Claude reads when it works in this repo
 - `START-HERE.md`: setup steps and a master prompt for Claude in the browser
 - `studio/contact.json`: who to contact for help (Claude reads it, do not edit)
+
+## Your design system
+
+- `design-system.html`: open it to see your rules. It reads `css/tokens.css`, so it updates when the tokens change. It is linked in the footer.
+- `skills/my-brand/SKILL.md`: a skill you fill in during move 03, so Claude follows your system for anything it makes.
+- `prompts/08-use-your-system-everywhere.md`: prompts for a post, flyer, newsletter, deck and brand sheet that match your site.
 
 ## Preview
 

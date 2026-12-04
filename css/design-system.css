@@ -1,0 +1,71 @@
+/*
+  design-system.css
+  Styles for design-system.html only. Reads css/tokens.css. No hex colours,
+  no font names. Change the tokens and this page changes.
+*/
+
+.ds-list { list-style: none; padding: 0; margin: 0; max-width: none; display: grid; gap: var(--space-4); }
+.ds-list > li { margin: 0; }
+
+/* Colour */
+.ds-swatches {
+  list-style: none; margin: 0; padding: 0; max-width: none;
+  display: grid; gap: var(--space-4);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+}
+.ds-swatch {
+  display: flex; align-items: center; gap: var(--space-4);
+  margin: 0; padding: var(--space-3);
+  border: var(--border-width) solid var(--color-border);
+  background: var(--color-bg); color: var(--color-text);
+}
+.ds-chip {
+  flex: none; width: 4rem; height: 4rem;
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius);
+}
+.ds-swatch p { margin: 0; }
+.ds-token { font-weight: var(--weight-bold); font-size: var(--text-sm); }
+.ds-hex { font-size: var(--text-sm); color: var(--color-muted); }
+
+/* Type */
+.ds-font { display: grid; gap: var(--space-2); padding: var(--space-4); border: var(--border-width) solid var(--color-border); background: var(--color-bg); }
+.ds-font > * { margin: 0; }
+.ds-font--display .ds-sample { font-family: var(--font-display); }
+.ds-font--body .ds-sample { font-family: var(--font-body); }
+.ds-sample { font-size: var(--text-2xl); line-height: var(--line-height-tight); }
+.ds-scale { list-style: none; margin: 0; padding: 0; max-width: none; }
+.ds-scale li {
+  display: grid; gap: var(--space-1); margin: 0;
+  padding-block: var(--space-3);
+  border-bottom: var(--border-width) solid var(--color-border);
+}
+.ds-scale .ds-line { margin: 0; max-width: none; line-height: var(--line-height-tight); font-family: var(--font-display); overflow-wrap: anywhere; }
+
+/* Spacing */
+.ds-spaces { list-style: none; margin: 0; padding: 0; max-width: none; display: grid; gap: var(--space-3); }
+.ds-spaces li { display: grid; grid-template-columns: 6rem 1fr; align-items: center; gap: var(--space-4); margin: 0; }
+.ds-spaces p { margin: 0; }
+.ds-bar { display: block; height: var(--space-4); background: var(--color-accent); max-width: 100%; }
+
+/* Shape */
+.ds-shapes { display: grid; gap: var(--space-4); grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); }
+.ds-shape {
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  min-height: 6rem; padding: var(--space-3);
+  background: var(--color-surface); color: var(--color-text);
+}
+.ds-shape--radius { border: var(--border-width) solid var(--color-border); border-radius: var(--radius); }
+.ds-shape--border { border: var(--border-width) solid var(--color-text); }
+.ds-shape--dashed { border: var(--border-width) dashed var(--color-border); border-radius: var(--radius); }
+
+/* Components */
+.ds-demo { display: grid; gap: var(--space-5); }
+.ds-demo h3 { margin-bottom: var(--space-2); }
+.ds-demo .actions { margin-top: 0; }
+.ds-demo .card, .ds-demo .form { max-width: 24rem; }
+
+/* Voice, imagery */
+.ds-two { display: grid; gap: var(--space-5); grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); }
+.ds-two ul { max-width: none; }
+.ds-nav-note { margin-top: var(--space-5); }

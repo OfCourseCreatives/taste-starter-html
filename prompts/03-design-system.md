@@ -16,10 +16,11 @@ like" words, three "never feels like" words, the one idea, voice notes, banned
 words). Keep "The one goal" as it is. Then write DESIGN.md: a colour palette
 with names and hex values, a font pairing with the reason for it, a type scale,
 spacing, and five "never" rules. Borrow the principles from my references, not
-the pixels. Then update css/tokens.css to match DESIGN.md. Show me each file for a yes
-before you move on. Do not touch the pages yet.
+the pixels. Then update css/tokens.css to match DESIGN.md. Then fill in design-system.html and skills/my-brand/SKILL.md
+from DESIGN.md and BRAND.md, and show me the design system page. Show me each file
+for a yes before you move on. Do not touch the other pages yet.
 ```
 
 ## Done when:
 
-BRAND.md and DESIGN.md have no [BRACKETS] left, css/tokens.css matches DESIGN.md, no page has been edited, and you read both files and they sound like you. The goal in BRAND.md is still the one you chose in move 02.
+BRAND.md and DESIGN.md have no [BRACKETS] left, css/tokens.css matches DESIGN.md, `design-system.html` and `skills/my-brand/SKILL.md` are filled in from them, you have looked at the design system page, no other page has been edited, and you read both files and they sound like you. The goal in BRAND.md is still the one you chose in move 02.

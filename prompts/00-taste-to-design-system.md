@@ -24,7 +24,9 @@ starting point for move 03.
      one font pairing and why it fits my taste, a type scale, spacing, corner
      and border style, how photos should look, and five "never" rules.
      Next to each rule, name the photo or line of my profile it came from.
-4. When I say yes, update css/tokens.css to match. Do not touch the pages yet.
+4. When I say yes, update css/tokens.css to match. Then fill in
+   design-system.html and skills/my-brand/SKILL.md from DESIGN.md and BRAND.md,
+   and show me the design system page. Do not touch the other pages yet.
 ```
 
 ## In the same Claude chat as your taste session (no repo)
@@ -57,4 +59,4 @@ Do not invent facts about my business. Put anything you need from me in
 
 ## Done when:
 
-You can point at any colour, font or rule and say which of your photos it came from, BRAND.md and DESIGN.md have no [BRACKETS] left, css/tokens.css matches DESIGN.md, and it sounds like you.
+You can point at any colour, font or rule and say which of your photos it came from, BRAND.md and DESIGN.md have no [BRACKETS] left, css/tokens.css matches DESIGN.md, `design-system.html` and `skills/my-brand/SKILL.md` are filled in, you have looked at the design system page, and it sounds like you.
