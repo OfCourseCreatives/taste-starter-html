@@ -31,6 +31,6 @@ Before you design or write anything for [BRAND NAME], read BRAND.md and DESIGN.m
 
 ## How to install
 
-- **Claude Code:** it already works from this folder. Claude finds `skills/my-brand/SKILL.md` on its own.
+- **Claude Code:** copy the `my-brand` folder into `.claude/skills/` in this project (or into `~/.claude/skills/` to use it in every project). Then ask for anything for your brand and Claude loads it.
 - **claude.ai:** zip the `my-brand` folder and upload it in Settings > Capabilities > Skills, if your plan has Skills.
 - **Any chat:** paste this whole file into a Project's instructions, or into the start of the chat.
