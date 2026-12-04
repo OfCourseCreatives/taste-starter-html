@@ -1,0 +1,64 @@
+/*
+  tokens.css
+  ALL design decisions live here. Colours, fonts, type scale, spacing,
+  radius, width. css/site.css only reads these values.
+
+  This is the file you (or Claude) rewrite in move 01.
+  Right now it is a grey wireframe on purpose. Taste comes from you.
+*/
+
+:root {
+  /* ---------- Colour ----------
+     Greys only for now. Replace with your named palette from DESIGN.md. */
+  --color-bg: #ffffff;          /* page background */
+  --color-surface: #efefef;     /* cards, image boxes, alternate sections */
+  --color-text: #1f1f1f;        /* body text and headings */
+  --color-muted: #595959;       /* secondary text, labels, notes */
+  --color-accent: #333333;      /* buttons, links, key moments */
+  --color-on-accent: #ffffff;   /* text that sits on the accent colour */
+  --color-border: #8c8c8c;      /* outlines, dividers, dashed image boxes */
+
+  /* ---------- Fonts ----------
+     System fonts, so nothing is downloaded. Swap in your pairing in move 01.
+     If you use a web font, add the @font-face or link in the HTML head
+     and keep a system fallback at the end of the stack. */
+  --font-display: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+
+  /* ---------- Type scale ----------
+     Fluid sizes: they grow with the screen. Format: clamp(min, preferred, max). */
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-base: 1.0625rem;
+  --text-lg: 1.25rem;
+  --text-xl: clamp(1.5rem, 1.2rem + 1.2vw, 2rem);
+  --text-2xl: clamp(1.875rem, 1.4rem + 2vw, 2.75rem);
+  --text-3xl: clamp(2.25rem, 1.5rem + 3.2vw, 4rem);
+
+  --weight-normal: 400;
+  --weight-bold: 700;
+  --line-height: 1.6;
+  --line-height-tight: 1.2;
+  --measure: 65ch;              /* longest comfortable line of text */
+
+  /* ---------- Spacing scale ---------- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 5rem;
+  --section-space: var(--space-8);   /* vertical gap between page sections */
+
+  /* ---------- Shape and layout ---------- */
+  --radius: 0;                  /* corner radius. 0 is square. */
+  --border-width: 2px;
+  --max-width: 68rem;           /* widest the content gets */
+  --touch-min: 2.75rem;         /* 44px minimum for anything you tap */
+
+  /* ---------- Motion ----------
+     Keep it restrained. site.css turns this off for people who ask. */
+  --motion-duration: 150ms;
+}

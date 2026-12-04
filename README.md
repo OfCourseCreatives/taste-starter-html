@@ -1,0 +1,74 @@
+# Taste starter: plain HTML
+
+**New here? Read [START-HERE.md](START-HERE.md) first.** It has the steps for Claude in the browser and one prompt to paste.
+
+A blank wireframe website in plain HTML and CSS. It is grey on purpose. You add
+the taste. It is the starting point for the workshop "Designing with Taste in
+the Age of AI", where you restyle it step by step with Claude using the seven
+moves in `FRAMEWORK.md`. There is no build step, no npm and nothing to install.
+
+## Start here
+
+Use Claude in the browser or Claude Code. Both follow the same seven moves. Full steps are in [START-HERE.md](START-HERE.md).
+
+**A. Claude in the browser:** download the ZIP, create a Claude Project, upload the files and paste the master prompt from `START-HERE.md`.
+
+**B. Claude Code:** click "Use this template" or fork the repo, clone it, open the folder in Claude Code and say "start". Claude greets you and begins move 01.
+
+## The 7 moves
+
+Do them in order.
+
+- [ ] 01. [Set the foundation](prompts/01-foundation.md): brand, voice and rules in `BRAND.md` and `DESIGN.md`, then `css/tokens.css`
+- [ ] 02. [Pick one goal](prompts/02-goal.md): the one thing the site must do
+- [ ] 03. [Gather references](prompts/03-references.md): screenshots in `references/`
+- [ ] 04. [Explore, then choose](prompts/04-explore.md): two or three homepage directions
+- [ ] 05. [Use real words](prompts/05-real-words.md): replace the `[BRACKETS]`
+- [ ] 06. [Review like a creative director](prompts/06-review.md): notes, not vibes, and a phone check
+- [ ] 07. [Approve and ship](prompts/07-ship.md): your yes, a real link, and `DECISIONS.md`
+
+## What is in the folder
+
+- `index.html`, `about.html`, `services.html`, `contact.html`: the four pages
+- `css/tokens.css`: every design decision (colours, fonts, sizes, spacing)
+- `css/site.css`: layout, built only from the tokens
+- `BRAND.md`, `DESIGN.md`, `references/`: your brief, your rules, your inspiration
+- `prompts/`: one prompt per move
+- `CLAUDE.md`: instructions Claude reads when it works in this repo
+- `START-HERE.md`: setup steps and a master prompt for Claude in the browser
+- `studio/contact.json`: who to contact for help (Claude reads it, do not edit)
+
+## Preview
+
+Open `index.html` in your browser by double-clicking it. After each change,
+refresh the page. To check the phone view, make the browser window narrow.
+
+## Put it online
+
+Pick one.
+
+- **GitHub Pages:** push the repo to GitHub, then go to Settings, Pages, and deploy from the `main` branch, root folder. Your link appears after a minute.
+- **Netlify Drop:** drag the whole folder onto the Netlify Drop page. You get a link straight away.
+- **Vercel:** import the repo in Vercel. It needs no build settings for plain HTML.
+
+The contact form does nothing until you connect it to a form service. Ask
+Claude to do it in move 07.
+
+## A Next.js version
+
+Prefer React and Next.js? See the sibling template: https://github.com/OfCourseCreatives/taste-starter-next
+
+## Need help?
+
+Taylor McGhee at Of Course Creatives can help if you are stuck or want something bigger than this template, such as booking, payments, a full brand or hosting setup.
+
+- Email: hello@ofcoursecreatives.com
+- Book a call: https://cal.com/ofcoursecreatives/30min
+- LinkedIn: https://www.linkedin.com/in/tayloramcghee
+- Website: https://ofcoursecreatives.com
+
+## Credit
+
+Made for the Designing with Taste in the Age of AI workshop by Taylor McGhee, Of Course Creatives.
+
+Licensed under the MIT License. See `LICENSE`.

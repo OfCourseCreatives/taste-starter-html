@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | [YOUR NAME]</title>
+  <meta name="description" content="[META DESCRIPTION: one sentence about how to get in touch]">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">[YOUR NAME OR LOGO]</a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <div class="container">
+        <h1>[CONTACT HEADLINE: how to reach you]</h1>
+        <p class="lede">[INTRO: one sentence. What to expect after they write, and how fast you reply.]</p>
+      </div>
+    </section>
+
+    <section class="section section--alt" aria-labelledby="form-heading">
+      <div class="container split split--top">
+        <div>
+          <h2 id="form-heading">[FORM HEADING]</h2>
+          <p class="note" id="form-note">This form is not wired up. Sending it does not send anything. To make it work, connect it to a form service such as Resend, Formspree or Netlify Forms, and set the form's action. Ask Claude to do this in move 07.</p>
+          <form class="form" aria-describedby="form-note">
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+            <button class="button" type="submit">[BUTTON TEXT]</button>
+          </form>
+        </div>
+        <div>
+          <h2>[DETAILS HEADING]</h2>
+          <dl class="details">
+            <dt>Email</dt>
+            <dd>[YOUR EMAIL ADDRESS]</dd>
+            <dt>Phone</dt>
+            <dd>[YOUR PHONE NUMBER, or delete this line]</dd>
+            <dt>Location</dt>
+            <dd>[YOUR CITY OR ADDRESS]</dd>
+            <dt>Hours</dt>
+            <dd>[WHEN YOU REPLY]</dd>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div>
+        <p><strong>[YOUR NAME]</strong></p>
+        <p class="fine-print">[ONE LINE: what you do]</p>
+        <p class="fine-print">[CITY OR SERVICE AREA]</p>
+      </div>
+      <nav aria-label="Footer">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <p class="fine-print">[COPYRIGHT LINE: year and name]</p>
+    </div>
+  </footer>
+</body>
+</html>
