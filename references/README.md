@@ -1,6 +1,6 @@
 # References
 
-Move 03 of 7: gather references.
+Move 01 of 7: collect inspiration.
 
 Drop two or three screenshots of sites you love into this folder. They do not
 need to be in your industry. Name each file after the site, for example

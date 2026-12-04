@@ -19,13 +19,13 @@ Use Claude in the browser or Claude Code. Both follow the same seven moves. Full
 
 Do them in order.
 
-- [ ] 01. [Set the foundation](prompts/01-foundation.md): brand, voice and rules in `BRAND.md` and `DESIGN.md`, then `css/tokens.css`
-- [ ] 02. [Pick one goal](prompts/02-goal.md): the one thing the site must do
-- [ ] 03. [Gather references](prompts/03-references.md): screenshots in `references/`
-- [ ] 04. [Explore, then choose](prompts/04-explore.md): two or three homepage directions
-- [ ] 05. [Use real words](prompts/05-real-words.md): replace the `[BRACKETS]`
-- [ ] 06. [Review like a creative director](prompts/06-review.md): notes, not vibes, and a phone check
-- [ ] 07. [Approve and ship](prompts/07-ship.md): your yes, a real link, and `DECISIONS.md`
+- [ ] 01. [Collect inspiration](prompts/01-inspiration.md): screenshots and notes in `references/`
+- [ ] 02. [Decide the one goal](prompts/02-goal.md): the one thing the site must do
+- [ ] 03. [Create your design system](prompts/03-design-system.md): brand, voice and rules in `BRAND.md` and `DESIGN.md`, then `css/tokens.css`
+- [ ] 04. [Ask for options](prompts/04-options.md): two or three homepage directions
+- [ ] 05. [Add your real content](prompts/05-real-content.md): replace the `[BRACKETS]`
+- [ ] 06. [Review and give notes (phone and desktop)](prompts/06-review.md): notes, not vibes, and a phone check
+- [ ] 07. [Approve and launch](prompts/07-launch.md): your yes, a real link, and `DECISIONS.md`
 
 ## What is in the folder
 

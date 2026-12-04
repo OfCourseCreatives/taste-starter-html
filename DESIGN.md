@@ -1,8 +1,8 @@
 # Design system
 
-Move 01 of 7: set the foundation (the rules before the pages).
+Move 03 of 7: create your design system (the rules before the pages).
 
-Fill this in after `BRAND.md` and your references. Then `css/tokens.css` is
+Fill this in after your references, your goal and `BRAND.md`. Then `css/tokens.css` is
 updated to match. Every value here must also exist in `css/tokens.css`.
 
 ## Palette

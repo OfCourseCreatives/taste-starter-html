@@ -1,8 +1,8 @@
 # Brand brief
 
-Move 01 of 7: set the foundation.
+Move 03 of 7: create your design system. The one goal below is chosen in move 02.
 
-Fill this in yourself, or let Claude interview you with `prompts/01-foundation.md`.
+Fill this in yourself, or let Claude interview you with `prompts/03-design-system.md`.
 Write in plain words. Short is fine. Do not let Claude invent anything here.
 
 ## What is this, and who is it for?

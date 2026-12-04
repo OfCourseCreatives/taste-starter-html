@@ -3,7 +3,7 @@
   ALL design decisions live here. Colours, fonts, type scale, spacing,
   radius, width. css/site.css only reads these values.
 
-  This is the file you (or Claude) rewrite in move 01.
+  This is the file you (or Claude) rewrite in move 03.
   Right now it is a grey wireframe on purpose. Taste comes from you.
 */
 
@@ -19,7 +19,7 @@
   --color-border: #8c8c8c;      /* outlines, dividers, dashed image boxes */
 
   /* ---------- Fonts ----------
-     System fonts, so nothing is downloaded. Swap in your pairing in move 01.
+     System fonts, so nothing is downloaded. Swap in your pairing in move 03.
      If you use a web font, add the @font-face or link in the HTML head
      and keep a system fallback at the end of the stack. */
   --font-display: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
